@@ -1,0 +1,332 @@
+table,group,item,metric,value,unit,count
+summary,,robot_models,count,3220,,
+summary,,manufacturers,count,471,,
+summary,,countries,count,25,,
+summary,,confirmed_figures,count,39649,,
+summary,,models_with_confirmed_figures,count,3086,,
+summary,,models_with_shop_price,count,207,,
+summary,,date,,2026-12-29,,
+category,industrial-arm,Industrial robot arms,models,578,,
+category,industrial-arm,Industrial robot arms,manufacturers,45,,
+category,actuator,Actuators & joint modules,models,430,,
+category,actuator,Actuators & joint modules,manufacturers,43,,
+category,amr,AMR / AGV / mobile robots,models,428,,
+category,amr,AMR / AGV / mobile robots,manufacturers,66,,
+category,cobot,Collaborative robots,models,266,,
+category,cobot,Collaborative robots,manufacturers,37,,
+category,dexterous-hand,Dexterous hands & grippers,models,235,,
+category,dexterous-hand,Dexterous hands & grippers,manufacturers,80,,
+category,other-component,Other components,models,227,,
+category,other-component,Other components,manufacturers,59,,
+category,humanoid,Humanoid robots,models,208,,
+category,humanoid,Humanoid robots,manufacturers,117,,
+category,service,Service robots,models,163,,
+category,service,Service robots,manufacturers,40,,
+category,lidar,LiDAR & 3D sensors,models,123,,
+category,lidar,LiDAR & 3D sensors,manufacturers,21,,
+category,reducer,Reducers,models,111,,
+category,reducer,Reducers,manufacturers,11,,
+category,drone,Drones,models,104,,
+category,drone,Drones,manufacturers,26,,
+category,outdoor,Outdoor robots,models,75,,
+category,outdoor,Outdoor robots,manufacturers,27,,
+category,education,Education & toy robots,models,67,,
+category,education,Education & toy robots,manufacturers,16,,
+category,quadruped,Quadruped robots,models,57,,
+category,quadruped,Quadruped robots,manufacturers,25,,
+category,mobile-manipulator,Mobile manipulators,models,56,,
+category,mobile-manipulator,Mobile manipulators,manufacturers,31,,
+category,underwater-drone,Underwater robots,models,37,,
+category,underwater-drone,Underwater robots,manufacturers,8,,
+category,exoskeleton,Exoskeletons,models,33,,
+category,exoskeleton,Exoskeletons,manufacturers,8,,
+category,medical,"Medical, surgical & rehab robots",models,22,,
+category,medical,"Medical, surgical & rehab robots",manufacturers,14,,
+country,CN,China,manufacturers,303,,
+country,CN,China,models,2405,,
+country,US,United States,manufacturers,63,,
+country,US,United States,models,156,,
+country,JP,Japan,manufacturers,15,,
+country,JP,Japan,models,188,,
+country,DE,Germany,manufacturers,13,,
+country,DE,Germany,models,82,,
+country,KR,South Korea,manufacturers,12,,
+country,KR,South Korea,models,85,,
+country,CA,Canada,manufacturers,12,,
+country,CA,Canada,models,50,,
+country,CH,Switzerland,manufacturers,7,,
+country,CH,Switzerland,models,47,,
+country,DK,Denmark,manufacturers,6,,
+country,DK,Denmark,models,53,,
+country,FR,France,manufacturers,6,,
+country,FR,France,models,8,,
+country,IT,Italy,manufacturers,5,,
+country,IT,Italy,models,64,,
+country,IN,India,manufacturers,4,,
+country,IN,India,models,12,,
+country,GB,United Kingdom,manufacturers,4,,
+country,GB,United Kingdom,models,12,,
+country,TW,Taiwan,manufacturers,3,,
+country,TW,Taiwan,models,16,,
+country,ES,Spain,manufacturers,3,,
+country,ES,Spain,models,10,,
+country,NO,Norway,manufacturers,3,,
+country,NO,Norway,models,5,,
+country,RU,Russia,manufacturers,2,,
+country,RU,Russia,models,3,,
+country,SG,Singapore,manufacturers,2,,
+country,SG,Singapore,models,3,,
+country,TR,Türkiye,manufacturers,1,,
+country,TR,Türkiye,models,9,,
+country,PT,Portugal,manufacturers,1,,
+country,PT,Portugal,models,4,,
+country,UA,Ukraine,manufacturers,1,,
+country,UA,Ukraine,models,3,,
+country,AT,Austria,manufacturers,1,,
+country,AT,Austria,models,1,,
+country,HR,Croatia,manufacturers,1,,
+country,HR,Croatia,models,1,,
+country,HK,Hong Kong,manufacturers,1,,
+country,HK,Hong Kong,models,1,,
+country,PK,Pakistan,manufacturers,1,,
+country,PK,Pakistan,models,1,,
+country,SE,Sweden,manufacturers,1,,
+country,SE,Sweden,models,1,,
+city,CN/shenzhen,Shenzhen,manufacturers,97,,
+city,CN/shenzhen,Shenzhen,models,960,,
+city,CN/shanghai,Shanghai,manufacturers,19,,
+city,CN/shanghai,Shanghai,models,124,,
+city,CN/beijing,Beijing,manufacturers,17,,
+city,CN/beijing,Beijing,models,220,,
+city,CN/hangzhou,Hangzhou,manufacturers,13,,
+city,CN/hangzhou,Hangzhou,models,83,,
+city,CN/dongguan,Dongguan,manufacturers,8,,
+city,CN/dongguan,Dongguan,models,61,,
+city,CN/suzhou,Suzhou,manufacturers,7,,
+city,CN/suzhou,Suzhou,models,56,,
+city,CN/guangzhou,Guangzhou,manufacturers,6,,
+city,CN/guangzhou,Guangzhou,models,15,,
+city,CN/wuxi,Wuxi,manufacturers,4,,
+city,CN/wuxi,Wuxi,models,40,,
+city,CN/nanjing,Nanjing,manufacturers,3,,
+city,CN/nanjing,Nanjing,models,25,,
+city,CN/chengdu,Chengdu,manufacturers,3,,
+city,CN/chengdu,Chengdu,models,7,,
+city,DK/odense,Odense,manufacturers,2,,
+city,DK/odense,Odense,models,38,,
+city,CN/ningbo,Ningbo,manufacturers,2,,
+city,CN/ningbo,Ningbo,models,13,,
+city,US/san-francisco,San Francisco,manufacturers,2,,
+city,US/san-francisco,San Francisco,models,7,,
+city,CN/yantai,Yantai,manufacturers,2,,
+city,CN/yantai,Yantai,models,6,,
+city,CN/wuhu,Wuhu,manufacturers,1,,
+city,CN/wuhu,Wuhu,models,112,,
+specification,humanoid,payload_kg,min,0.5,kg,105
+specification,humanoid,payload_kg,first_quartile,3,kg,105
+specification,humanoid,payload_kg,median,5,kg,105
+specification,humanoid,payload_kg,third_quartile,10,kg,105
+specification,humanoid,payload_kg,max,60,kg,105
+specification,humanoid,height_cm,min,24.5,cm,129
+specification,humanoid,height_cm,first_quartile,140,cm,129
+specification,humanoid,height_cm,median,164,cm,129
+specification,humanoid,height_cm,third_quartile,173,cm,129
+specification,humanoid,height_cm,max,220,cm,129
+specification,humanoid,runtime_h,min,0.333333,h,108
+specification,humanoid,runtime_h,first_quartile,2,h,108
+specification,humanoid,runtime_h,median,4,h,108
+specification,humanoid,runtime_h,third_quartile,6.25,h,108
+specification,humanoid,runtime_h,max,12,h,108
+specification,quadruped,payload_kg,min,0.454,kg,45
+specification,quadruped,payload_kg,first_quartile,8,kg,45
+specification,quadruped,payload_kg,median,20,kg,45
+specification,quadruped,payload_kg,third_quartile,40,kg,45
+specification,quadruped,payload_kg,max,200,kg,45
+specification,quadruped,runtime_h,min,0.5,h,39
+specification,quadruped,runtime_h,first_quartile,1.625,h,39
+specification,quadruped,runtime_h,median,3,h,39
+specification,quadruped,runtime_h,third_quartile,5,h,39
+specification,quadruped,runtime_h,max,12,h,39
+specification,quadruped,max_step_cm,min,15,cm,44
+specification,quadruped,max_step_cm,first_quartile,20,cm,44
+specification,quadruped,max_step_cm,median,27.5,cm,44
+specification,quadruped,max_step_cm,third_quartile,40,cm,44
+specification,quadruped,max_step_cm,max,80,cm,44
+specification,cobot,payload_kg,min,0.25,kg,261
+specification,cobot,payload_kg,first_quartile,3,kg,261
+specification,cobot,payload_kg,median,7,kg,261
+specification,cobot,payload_kg,third_quartile,15,kg,261
+specification,cobot,payload_kg,max,45,kg,261
+specification,cobot,reach_mm,min,260,mm,252
+specification,cobot,reach_mm,first_quartile,750,mm,252
+specification,cobot,reach_mm,median,948,mm,252
+specification,cobot,reach_mm,third_quartile,1333,mm,252
+specification,cobot,reach_mm,max,2246,mm,252
+specification,cobot,repeatability_mm,min,0.01,mm,243
+specification,cobot,repeatability_mm,first_quartile,0.03,mm,243
+specification,cobot,repeatability_mm,median,0.05,mm,243
+specification,cobot,repeatability_mm,third_quartile,0.05,mm,243
+specification,cobot,repeatability_mm,max,1,mm,243
+specification,industrial-arm,payload_kg,min,0.5,kg,514
+specification,industrial-arm,payload_kg,first_quartile,7,kg,514
+specification,industrial-arm,payload_kg,median,15,kg,514
+specification,industrial-arm,payload_kg,third_quartile,100,kg,514
+specification,industrial-arm,payload_kg,max,900,kg,514
+specification,industrial-arm,reach_mm,min,250,mm,519
+specification,industrial-arm,reach_mm,first_quartile,804.5,mm,519
+specification,industrial-arm,reach_mm,median,1725,mm,519
+specification,industrial-arm,reach_mm,third_quartile,2700,mm,519
+specification,industrial-arm,reach_mm,max,4683,mm,519
+specification,industrial-arm,repeatability_mm,min,0.008,mm,480
+specification,industrial-arm,repeatability_mm,first_quartile,0.025,mm,480
+specification,industrial-arm,repeatability_mm,median,0.05,mm,480
+specification,industrial-arm,repeatability_mm,third_quartile,0.07,mm,480
+specification,industrial-arm,repeatability_mm,max,0.5,mm,480
+specification,amr,payload_kg,min,4,kg,378
+specification,amr,payload_kg,first_quartile,272,kg,378
+specification,amr,payload_kg,median,900,kg,378
+specification,amr,payload_kg,third_quartile,1500,kg,378
+specification,amr,payload_kg,max,200000,kg,378
+specification,amr,runtime_h,min,2,h,247
+specification,amr,runtime_h,first_quartile,7,h,247
+specification,amr,runtime_h,median,8,h,247
+specification,amr,runtime_h,third_quartile,8,h,247
+specification,amr,runtime_h,max,25,h,247
+specification,amr,positioning_accuracy_mm,min,1,mm,236
+specification,amr,positioning_accuracy_mm,first_quartile,10,mm,236
+specification,amr,positioning_accuracy_mm,median,10,mm,236
+specification,amr,positioning_accuracy_mm,third_quartile,10,mm,236
+specification,amr,positioning_accuracy_mm,max,100,mm,236
+specification,service,runtime_h,min,1,h,99
+specification,service,runtime_h,first_quartile,3.125,h,99
+specification,service,runtime_h,median,5,h,99
+specification,service,runtime_h,third_quartile,8,h,99
+specification,service,runtime_h,max,24,h,99
+specification,service,coverage_m2h,min,15,m²/h,34
+specification,service,coverage_m2h,first_quartile,325,m²/h,34
+specification,service,coverage_m2h,median,825,m²/h,34
+specification,service,coverage_m2h,third_quartile,1995,m²/h,34
+specification,service,coverage_m2h,max,4000,m²/h,34
+specification,service,payload_kg,min,5,kg,32
+specification,service,payload_kg,first_quartile,18.75,kg,32
+specification,service,payload_kg,median,40,kg,32
+specification,service,payload_kg,third_quartile,162.5,kg,32
+specification,service,payload_kg,max,300,kg,32
+specification,drone,max_flight_min,min,4.5,min,79
+specification,drone,max_flight_min,first_quartile,28,min,79
+specification,drone,max_flight_min,median,42,min,79
+specification,drone,max_flight_min,third_quartile,55,min,79
+specification,drone,max_flight_min,max,1440,min,79
+specification,drone,payload_kg,min,0.2,kg,39
+specification,drone,payload_kg,first_quartile,2.45,kg,39
+specification,drone,payload_kg,median,10,kg,39
+specification,drone,payload_kg,third_quartile,50,kg,39
+specification,drone,payload_kg,max,180,kg,39
+specification,drone,max_takeoff_weight_kg,min,0.31,kg,44
+specification,drone,max_takeoff_weight_kg,first_quartile,1.99975,kg,44
+specification,drone,max_takeoff_weight_kg,median,9.1,kg,44
+specification,drone,max_takeoff_weight_kg,third_quartile,56.25,kg,44
+specification,drone,max_takeoff_weight_kg,max,308,kg,44
+specification,dexterous-hand,payload_kg,min,0.05,kg,151
+specification,dexterous-hand,payload_kg,first_quartile,1,kg,151
+specification,dexterous-hand,payload_kg,median,3.5,kg,151
+specification,dexterous-hand,payload_kg,third_quartile,10,kg,151
+specification,dexterous-hand,payload_kg,max,50,kg,151
+specification,dexterous-hand,weight_kg,min,0.098,kg,173
+specification,dexterous-hand,weight_kg,first_quartile,0.5,kg,173
+specification,dexterous-hand,weight_kg,median,0.75,kg,173
+specification,dexterous-hand,weight_kg,third_quartile,1.07,kg,173
+specification,dexterous-hand,weight_kg,max,8.5,kg,173
+specification,actuator,rated_torque_nm,min,0.1,N·m,220
+specification,actuator,rated_torque_nm,first_quartile,2.4725,N·m,220
+specification,actuator,rated_torque_nm,median,8.5,N·m,220
+specification,actuator,rated_torque_nm,third_quartile,26.8125,N·m,220
+specification,actuator,rated_torque_nm,max,557,N·m,220
+specification,actuator,peak_torque_nm,min,0.2,N·m,244
+specification,actuator,peak_torque_nm,first_quartile,7.1525,N·m,244
+specification,actuator,peak_torque_nm,median,25,N·m,244
+specification,actuator,peak_torque_nm,third_quartile,84.46,N·m,244
+specification,actuator,peak_torque_nm,max,1500,N·m,244
+specification,actuator,diameter_mm,min,16,mm,173
+specification,actuator,diameter_mm,first_quartile,57,mm,173
+specification,actuator,diameter_mm,median,79,mm,173
+specification,actuator,diameter_mm,third_quartile,96,mm,173
+specification,actuator,diameter_mm,max,175,mm,173
+specification,lidar,range_m,min,0.32,m,110
+specification,lidar,range_m,first_quartile,5,m,110
+specification,lidar,range_m,median,20,m,110
+specification,lidar,range_m,third_quartile,70,m,110
+specification,lidar,range_m,max,1845,m,110
+specification,lidar,fov_h_deg,min,48,°,96
+specification,lidar,fov_h_deg,first_quartile,87.75,°,96
+specification,lidar,fov_h_deg,median,120,°,96
+specification,lidar,fov_h_deg,third_quartile,271.5,°,96
+specification,lidar,fov_h_deg,max,360,°,96
+specification,lidar,accuracy_cm,min,0.003,cm,50
+specification,lidar,accuracy_cm,first_quartile,0.5,cm,50
+specification,lidar,accuracy_cm,median,1.175,cm,50
+specification,lidar,accuracy_cm,third_quartile,2.375,cm,50
+specification,lidar,accuracy_cm,max,5,cm,50
+specification,mobile-manipulator,payload_kg,min,1,kg,31
+specification,mobile-manipulator,payload_kg,first_quartile,3.5,kg,31
+specification,mobile-manipulator,payload_kg,median,5,kg,31
+specification,mobile-manipulator,payload_kg,third_quartile,11,kg,31
+specification,mobile-manipulator,payload_kg,max,60,kg,31
+specification,mobile-manipulator,reach_mm,min,280,mm,25
+specification,mobile-manipulator,reach_mm,first_quartile,663,mm,25
+specification,mobile-manipulator,reach_mm,median,870,mm,25
+specification,mobile-manipulator,reach_mm,third_quartile,1200,mm,25
+specification,mobile-manipulator,reach_mm,max,1950,mm,25
+specification,mobile-manipulator,runtime_h,min,0.666667,h,35
+specification,mobile-manipulator,runtime_h,first_quartile,5,h,35
+specification,mobile-manipulator,runtime_h,median,6,h,35
+specification,mobile-manipulator,runtime_h,third_quartile,8,h,35
+specification,mobile-manipulator,runtime_h,max,16,h,35
+specification,outdoor,coverage_m2,min,180,m²,21
+specification,outdoor,coverage_m2,first_quartile,1000,m²,21
+specification,outdoor,coverage_m2,median,2023.4,m²,21
+specification,outdoor,coverage_m2,third_quartile,7500,m²,21
+specification,outdoor,coverage_m2,max,70000,m²,21
+specification,outdoor,runtime_h,min,0.666667,h,44
+specification,outdoor,runtime_h,first_quartile,1.7085,h,44
+specification,outdoor,runtime_h,median,2.75,h,44
+specification,outdoor,runtime_h,third_quartile,6.25,h,44
+specification,outdoor,runtime_h,max,16,h,44
+specification,outdoor,weight_kg,min,3.04,kg,41
+specification,outdoor,weight_kg,first_quartile,14,kg,41
+specification,outdoor,weight_kg,median,49,kg,41
+specification,outdoor,weight_kg,third_quartile,165,kg,41
+specification,outdoor,weight_kg,max,2800,kg,41
+specification,education,weight_kg,min,0.64,kg,39
+specification,education,weight_kg,first_quartile,1.165,kg,39
+specification,education,weight_kg,median,1.7,kg,39
+specification,education,weight_kg,third_quartile,3.275,kg,39
+specification,education,weight_kg,max,33,kg,39
+specification,education,payload_kg,min,0.2,kg,20
+specification,education,payload_kg,first_quartile,0.25,kg,20
+specification,education,payload_kg,median,0.45,kg,20
+specification,education,payload_kg,third_quartile,0.5,kg,20
+specification,education,payload_kg,max,1.5,kg,20
+specification,reducer,backlash_arcmin,min,0.166667,arcmin,93
+specification,reducer,backlash_arcmin,first_quartile,0.333333,arcmin,93
+specification,reducer,backlash_arcmin,median,12,arcmin,93
+specification,reducer,backlash_arcmin,third_quartile,20,arcmin,93
+specification,reducer,backlash_arcmin,max,90,arcmin,93
+specification,reducer,weight_kg,min,0.0022,kg,41
+specification,reducer,weight_kg,first_quartile,1.5,kg,41
+specification,reducer,weight_kg,median,5.3,kg,41
+specification,reducer,weight_kg,third_quartile,9.2,kg,41
+specification,reducer,weight_kg,max,16.9,kg,41
+specification,underwater-drone,max_depth_m,min,15,m,31
+specification,underwater-drone,max_depth_m,first_quartile,100,m,31
+specification,underwater-drone,max_depth_m,median,300,m,31
+specification,underwater-drone,max_depth_m,third_quartile,350,m,31
+specification,underwater-drone,max_depth_m,max,6000,m,31
+specification,underwater-drone,weight_kg,min,1.1,kg,25
+specification,underwater-drone,weight_kg,first_quartile,11.8,kg,25
+specification,underwater-drone,weight_kg,median,38,kg,25
+specification,underwater-drone,weight_kg,third_quartile,140,kg,25
+specification,underwater-drone,weight_kg,max,21000,kg,25
+source_grade,,B,confirmed_figures,8788,,
+source_grade,,C,confirmed_figures,29973,,
+source_grade,,D,confirmed_figures,888,,

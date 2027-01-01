@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.global-robot-index/robot-data-mcp",
+  "title": "Global Robot Index statistics",
+  "description": "Robot statistics with sample sizes: typical specs, shop prices, makers by country. No key needed.",
+  "version": "1.0.0",
+  "websiteUrl": "https://globalrobotindex.com/en/statistics",
+  "repository": {
+    "url": "https://github.com/global-robot-index/robot-data-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/global-robot-index/robot-data-mcp/releases/download/v1.0.0/robot-data-mcp.mcpb",
+      "version": "1.0.0",
+      "fileSha256": "",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

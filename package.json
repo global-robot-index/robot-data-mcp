@@ -1,0 +1,12 @@
+{
+  "name": "robot-data-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for robot statistics: typical specifications, shop prices and makers by place",
+  "license": "MIT",
+  "author": "Global Robot Index (https://globalrobotindex.com/en)",
+  "repository": { "type": "git", "url": "git+https://github.com/global-robot-index/robot-data-mcp.git" },
+  "bin": { "robot-data-mcp": "server.js" },
+  "files": ["server.js", "data"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" }
+}

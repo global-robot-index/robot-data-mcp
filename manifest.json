@@ -1,0 +1,64 @@
+{
+  "manifest_version": "0.3",
+  "name": "robot-data-mcp",
+  "display_name": "Robot data by Global Robot Index",
+  "version": "1.0.0",
+  "description": "Robot statistics with sample sizes: typical specs, shop prices, makers by country. No key needed.",
+  "author": {
+    "name": "Global Robot Index",
+    "url": "https://globalrobotindex.com/en"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/global-robot-index/robot-data-mcp"
+  },
+  "homepage": "https://globalrobotindex.com/en/statistics",
+  "support": "https://github.com/global-robot-index/robot-data-mcp/issues",
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "server.js",
+    "mcp_config": {
+      "command": "node",
+      "args": [
+        "${__dirname}/server.js"
+      ]
+    }
+  },
+  "tools": [
+    {
+      "name": "list_robot_categories",
+      "description": "Robot and component categories with model and maker counts"
+    },
+    {
+      "name": "get_typical_specifications",
+      "description": "Ranges and medians of published specifications for one category"
+    },
+    {
+      "name": "get_shop_prices",
+      "description": "Shop price ranges and how many models have a price"
+    },
+    {
+      "name": "get_makers_by_place",
+      "description": "Makers and models by country or city"
+    }
+  ],
+  "keywords": [
+    "robotics",
+    "robots",
+    "statistics",
+    "prices",
+    "open data"
+  ],
+  "license": "MIT",
+  "compatibility": {
+    "platforms": [
+      "darwin",
+      "win32",
+      "linux"
+    ],
+    "runtimes": {
+      "node": ">=18.0.0"
+    }
+  }
+}
