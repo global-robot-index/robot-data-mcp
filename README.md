@@ -1,5 +1,7 @@
 # Robot data for AI assistants
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-global-robot-index-robot-data-mcp-69753862/badge.svg)](https://www.tensorblock.co/mcp/servers/github-global-robot-index-robot-data-mcp-69753862)
+
 An MCP server that lets Claude, Cursor and other assistants answer questions about robots with numbers you can check. It runs on your computer, needs no account or key, and makes no network calls.
 
 Ask things like:
